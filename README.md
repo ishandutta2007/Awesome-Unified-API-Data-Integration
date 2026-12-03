@@ -73,91 +73,91 @@ The global **iPaaS and Data Integration** market is valued at roughly **$22B–$
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation and integration platform with 400+ native app connectors, webhook triggers, and custom JavaScript/Python nodes.
 
-- **[Kong Gateway](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native open-source API gateway and integration proxy offering authentication, rate limiting, request transformation, and plugin extensibility.
 
-- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
   Open-source data federation engine that unifies multiple databases, REST APIs, and GraphQL services into a single real-time GraphQL API.
 
-- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Event-driven, declarative orchestration and data integration platform supporting APIs, SQL, Python, and cloud-native workflows at scale.
 
-- **[PostgREST](https://github.com/PostgREST/postgrest)** [![GitHub stars](https://img.shields.io/github/stars/PostgREST/postgrest?style=social&color=white)](https://github.com/PostgREST/postgrest/stargazers)  
+- **[PostgREST](https://github.com/PostgREST/postgrest)** [![GitHub_Stars](https://img.shields.io/github/stars/PostgREST/postgrest?style=social&color=white)](https://github.com/PostgREST/postgrest/stargazers)  
   Automatically turns any PostgreSQL database schema into a clean, standards-compliant RESTful API.
 
-- **[Dapr](https://github.com/dapr/dapr)** [![GitHub stars](https://img.shields.io/github/stars/dapr/dapr?style=social&color=white)](https://github.com/dapr/dapr/stargazers)  
+- **[Dapr](https://github.com/dapr/dapr)** [![GitHub_Stars](https://img.shields.io/github/stars/dapr/dapr?style=social&color=white)](https://github.com/dapr/dapr/stargazers)  
   Portable, event-driven runtime for building resilient microservice integrations, state management, pub/sub, and unified service-to-service APIs.
 
-- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Open-source, all-in-one automation and embedded iPaaS platform featuring a type-safe TypeScript piece framework and white-label embedding SDK.
 
-- **[Node-RED](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Low-code, flow-based programming tool widely used for wiring together REST APIs, webhooks, message brokers, and enterprise services.
 
-- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Open-source data integration platform with 500+ connectors and a low-code CDK for syncing APIs, databases, and SaaS tools into central data stores.
 
-- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Open-source developer platform and workflow engine for turning scripts (Python, TypeScript, Go, SQL) into auto-generated UIs, webhooks, and API integrations.
 
-- **[Trigger.dev](https://github.com/triggerdotdev/trigger.dev)** [![GitHub stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+- **[Trigger.dev](https://github.com/triggerdotdev/trigger.dev)** [![GitHub_Stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
   Open-source background jobs and API integration framework for TypeScript with long-running tasks, retries, and webhook handling.
 
-- **[Automatisch](https://github.com/automatisch/automatisch)** [![GitHub stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
+- **[Automatisch](https://github.com/automatisch/automatisch)** [![GitHub_Stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
   Open-source, self-hosted Zapier alternative enabling automated data flows and API triggers across business apps without vendor lock-in.
 
-- **[Nango](https://github.com/NangoHQ/nango)** [![GitHub stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
+- **[Nango](https://github.com/NangoHQ/nango)** [![GitHub_Stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
   Open-source unified API and integration infrastructure providing pre-built OAuth for 400+ APIs, bi-directional syncs, webhooks, and TypeScript custom integrations.
 
-- **[Pipedream](https://github.com/pipedreamhq/pipedream)** [![GitHub stars](https://img.shields.io/github/stars/pipedreamhq/pipedream?style=social&color=white)](https://github.com/pipedreamhq/pipedream/stargazers)  
+- **[Pipedream](https://github.com/pipedreamhq/pipedream)** [![GitHub_Stars](https://img.shields.io/github/stars/pipedreamhq/pipedream?style=social&color=white)](https://github.com/pipedreamhq/pipedream/stargazers)  
   Developer-first integration platform with thousands of open-source API connectors, event triggers, and serverless workflow components.
 
-- **[Tyk API Gateway](https://github.com/TykTechnologies/tyk)** [![GitHub stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
+- **[Tyk API Gateway](https://github.com/TykTechnologies/tyk)** [![GitHub_Stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
   Open-source API lifecycle management, GraphQL federation, and protocol mediation gateway.
 
-- **[Benthos / Redpanda Connect](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Benthos / Redpanda Connect](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Declarative, stateless stream and HTTP API message transformation pipelines.
 
-- **[CloudQuery](https://github.com/cloudquery/cloudquery)** [![GitHub stars](https://img.shields.io/github/stars/cloudquery/cloudquery?style=social&color=white)](https://github.com/cloudquery/cloudquery/stargazers)  
+- **[CloudQuery](https://github.com/cloudquery/cloudquery)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudquery/cloudquery?style=social&color=white)](https://github.com/cloudquery/cloudquery/stargazers)  
   High-performance open-source ELT framework syncing cloud infrastructure and SaaS APIs into normalized SQL tables for unified querying.
 
-- **[Apache Camel](https://github.com/apache/camel)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
+- **[Apache Camel](https://github.com/apache/camel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
   Versatile open-source Enterprise Integration Patterns (EIP) framework with 300+ components for routing, transforming, and mediating data across protocols and APIs.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Visual, high-throughput data routing, API ingestion, and provenance tracking across enterprise systems.
 
-- **[dlt (data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt (data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Lightweight open-source Python library for building declarative, schema-evolving API-to-database data pipelines with minimal boilerplate.
 
-- **[KrakenD](https://github.com/krakend/krakend-ce)** [![GitHub stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers)  
+- **[KrakenD](https://github.com/krakend/krakend-ce)** [![GitHub_Stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers)  
   Ultra-high-performance open-source stateless API Gateway that aggregates, transforms, and merges multiple backend API responses into unified endpoints.
 
-- **[Meltano](https://github.com/meltano/meltano)** [![GitHub stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
+- **[Meltano](https://github.com/meltano/meltano)** [![GitHub_Stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
   CLI-driven DataOps integration built around the open-source Singer specification for API taps and targets.
 
-- **[Apache Hop](https://github.com/apache/hop)** [![GitHub stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
+- **[Apache Hop](https://github.com/apache/hop)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
   Visual data orchestration and integration platform for designing metadata-driven ETL/API pipelines.
 
-- **[WunderGraph Cosmo](https://github.com/wundergraph/cosmo)** [![GitHub stars](https://img.shields.io/github/stars/wundergraph/cosmo?style=social&color=white)](https://github.com/wundergraph/cosmo/stargazers)  
+- **[WunderGraph Cosmo](https://github.com/wundergraph/cosmo)** [![GitHub_Stars](https://img.shields.io/github/stars/wundergraph/cosmo?style=social&color=white)](https://github.com/wundergraph/cosmo/stargazers)  
   Open-source GraphQL federation and API composition platform unifying distributed microservices and external APIs into one unified graph.
 
-- **[Grafbase](https://github.com/grafbase/grafbase)** [![GitHub stars](https://img.shields.io/github/stars/grafbase/grafbase?style=social&color=white)](https://github.com/grafbase/grafbase/stargazers)  
+- **[Grafbase](https://github.com/grafbase/grafbase)** [![GitHub_Stars](https://img.shields.io/github/stars/grafbase/grafbase?style=social&color=white)](https://github.com/grafbase/grafbase/stargazers)  
   Open-source GraphQL federation gateway unifying multiple data sources, REST endpoints, and subgraphs into a single edge API layer.
 
-- **[Panora](https://github.com/panoratech/Panora)** [![GitHub stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
+- **[Panora](https://github.com/panoratech/Panora)** [![GitHub_Stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
   Open-source Unified API platform allowing developers to connect CRM, Ticketing, Accounting, ATS, and File Storage integrations via a single normalized data model.
 
-- **[Apache Camel Karavan](https://github.com/apache/camel-karavan)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel-karavan?style=social&color=white)](https://github.com/apache/camel-karavan/stargazers)  
+- **[Apache Camel Karavan](https://github.com/apache/camel-karavan)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel-karavan?style=social&color=white)](https://github.com/apache/camel-karavan/stargazers)  
   Visual low-code integration designer and runtime built on Apache Camel for rapidly designing cloud-native API routes and data integrations.
 
-- **[Supaglue](https://github.com/supaglue-labs/supaglue)** [![GitHub stars](https://img.shields.io/github/stars/supaglue-labs/supaglue?style=social&color=white)](https://github.com/supaglue-labs/supaglue/stargazers)  
+- **[Supaglue](https://github.com/supaglue-labs/supaglue)** [![GitHub_Stars](https://img.shields.io/github/stars/supaglue-labs/supaglue?style=social&color=white)](https://github.com/supaglue-labs/supaglue/stargazers)  
   Open-source developer platform for building native, customer-facing SaaS integrations with managed OAuth, unified schemas, and bi-directional sync.
 
-- **[WSO2 Micro Integrator](https://github.com/wso2/micro-integrator)** [![GitHub stars](https://img.shields.io/github/stars/wso2/micro-integrator?style=social&color=white)](https://github.com/wso2/micro-integrator/stargazers)  
+- **[WSO2 Micro Integrator](https://github.com/wso2/micro-integrator)** [![GitHub_Stars](https://img.shields.io/github/stars/wso2/micro-integrator?style=social&color=white)](https://github.com/wso2/micro-integrator/stargazers)  
   Cloud-native open-source integration runtime and ESB supporting API mediation, protocol switching, message transformation, and SaaS connectors.
 
 **Frameworks for building custom systems**: Combine **Nango** (managed OAuth & connector sync), **Panora** or **Hasura** (unified normalized API layer), **Activepieces** or **Apache Camel** (visual workflow & EIP routing), and **Kong** or **KrakenD** (API gateway aggregation) for a complete open-source Unified API & Data Integration platform.
